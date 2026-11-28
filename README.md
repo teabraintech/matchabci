@@ -10,7 +10,7 @@
 <p align="center">
   <img alt="status" src="https://img.shields.io/badge/status-preview-6E8B74">
   <img alt="code" src="https://img.shields.io/badge/source-coming%20soon-2F5245">
-  <img alt="platforms" src="https://img.shields.io/badge/platforms-macOS%20·%20iOS%20·%20watchOS%20·%20Android-A9C4A0">
+  <img alt="platforms" src="https://img.shields.io/badge/platforms-Apple%20·%20Android%20·%20Windows%20(soon)-A9C4A0">
   <img alt="paradigm" src="https://img.shields.io/badge/first%20paradigm-motor%20imagery-CFE0C3">
 </p>
 
@@ -137,7 +137,7 @@ On a later day, MatchaBCI can offer the model you trained last time, but only af
   <img src="assets/diagrams/en/architecture.svg" width="100%" alt="Apps on Mac, iPhone, Apple Watch and Android sit on a session kernel, a real-time C++ core and signal sources; an AI agent proposes actions through the same gateway">
 </p>
 
-- **One core, every platform.** The same real-time engine runs on Mac, iPhone, Apple Watch and Android.
+- **One core, every device.** The same real-time engine runs on computers, phones, tablets and watches: Apple and Android today, Windows next.
 - **The agent goes through the same door as you.** It can't do anything the app itself couldn't, and every decision is logged and can be replayed.
 - **The language model is swappable.** The session runs without one; a remote model today, an on-device one later.
 - **Your raw signals stay on your device.**
@@ -147,7 +147,7 @@ On a later day, MatchaBCI can offer the model you trained last time, but only af
 - 🧠 **Run a complete motor-imagery BCI session with an agent**: from connecting and checking the signal, through calibration and training, to testing and control, coached step by step.
 - 🛡️ **Keep you in charge**: control only after the model passes a test and you agree, and Stop works at any moment.
 - 🔁 **Remember you**: it can reuse your model from an earlier session after a short check.
-- 📱 **Work across your devices**: Mac, iPhone and Apple Watch, linked securely, plus an Android app.
+- 📱 **Work across your devices**: computer, phone and watch linked securely, with apps for Apple and Android.
 - 🧪 **Check itself**: the agent is tested against replays of public EEG datasets with injected faults.
 
 So far this runs on simulated and recorded EEG. Validation with real headsets and with people is next.
@@ -155,7 +155,8 @@ So far this runs on simulated and recorded EEG. Validation with real headsets an
 ## What's next
 
 - 🔓 **Open-source the code** in this repository.
-- 🎧 **Work with real headsets**, validated on hardware, and on real iPhone and Apple Watch devices.
+- 🎧 **Work with real headsets**, validated on hardware and on real phones and watches.
+- 💻 **More ecosystems and wearables**: a Windows app, and more phones, watches and bands.
 - 🔌 **Support many more devices**: consumer and research headsets from different vendors, through one interface.
 - 🌐 **Go beyond EEG**: bring in other neural and physiological signals such as fNIRS, EMG and EOG, so the same agent can work with more kinds of devices.
 - ⚡ **Shorter calibration**, more BCI paradigms, and voice-first sessions.

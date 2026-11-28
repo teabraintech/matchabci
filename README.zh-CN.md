@@ -10,7 +10,7 @@
 <p align="center">
   <img alt="status" src="https://img.shields.io/badge/状态-预览版-6E8B74">
   <img alt="code" src="https://img.shields.io/badge/源代码-即将发布-2F5245">
-  <img alt="platforms" src="https://img.shields.io/badge/平台-macOS%20·%20iOS%20·%20watchOS%20·%20Android-A9C4A0">
+  <img alt="platforms" src="https://img.shields.io/badge/平台-Apple%20·%20Android%20·%20Windows（即将支持）-A9C4A0">
   <img alt="paradigm" src="https://img.shields.io/badge/首个范式-运动想象-CFE0C3">
 </p>
 
@@ -134,7 +134,7 @@
   <img src="assets/diagrams/zh/architecture.svg" width="100%" alt="Mac、iPhone、Apple Watch、Android 应用之下是会话内核、实时 C++ 内核和信号来源；AI 智能体通过同一个网关提议操作">
 </p>
 
-- **一个内核，所有平台共用。** 同一个实时引擎运行在 Mac、iPhone、Apple Watch 和 Android 上。
+- **一个内核，所有设备共用。** 同一个实时引擎运行在电脑、手机、平板和手表上：现在支持 Apple 和 Android，接下来是 Windows。
 - **智能体和你走同一扇门。** 应用本身做不到的事，智能体也做不到；每个决定都有记录、可以回放。
 - **语言模型可以替换。** 没有大模型，会话照样能跑；现在用远程模型，以后换成端侧模型。
 - **原始信号留在你的设备上。**
@@ -144,7 +144,7 @@
 - 🧠 **由智能体带你完成一次完整的运动想象 BCI 会话**：从连接、检查信号，到校准、训练，再到测试和控制，每一步都有指导。
 - 🛡️ **始终由你做主**：模型通过测试、并且你同意之后才能控制，任何时候都能一键停止。
 - 🔁 **记得你**：经过简短检验后，可以复用你之前训练的模型。
-- 📱 **多设备协同**：Mac、iPhone、Apple Watch 安全互联，另有 Android 应用。
+- 📱 **多设备协同**：电脑、手机、手表安全互联，已有 Apple 和 Android 应用。
 - 🧪 **自我检验**：智能体在公开脑电数据集的回放上、加入各种故障进行测试。
 
 目前这些都运行在模拟和已录制的脑电数据上，下一步是用真实设备和真人验证。
@@ -152,7 +152,8 @@
 ## 接下来要做什么
 
 - 🔓 **在这个仓库开源代码。**
-- 🎧 **接入真实设备**：在硬件上验证，并在真实的 iPhone 和 Apple Watch 上运行。
+- 🎧 **接入真实设备**：在硬件上验证，并在真实的手机和手表上运行。
+- 💻 **更多生态与可穿戴设备**：Windows 应用，以及更多手机、手表和手环。
 - 🔌 **兼容更多设备**：通过统一的接口，接入不同厂商的消费级和科研级设备。
 - 🌐 **不止脑电**：接入 fNIRS、肌电（EMG）、眼电（EOG）等更多模态的神经与生理信号，让同一个智能体能配合更多种类的设备。
 - ⚡ **更短的校准**、更多 BCI 范式，以及以语音为主的会话。
