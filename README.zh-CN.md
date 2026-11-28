@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-zh.svg" alt="MatchaBCI OS：由智能体代替实验室操作员，让脑机接口走进家庭" width="100%">
+  <img src="assets/banner-zh.svg" alt="MatchaBCI：面向脑机接口的智能体 AI 操作系统" width="100%">
 </p>
 
 <p align="center">

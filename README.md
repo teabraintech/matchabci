@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="MatchaBCI OS — an agent that does the lab operator's job, so brain–computer interfaces can work at home" width="100%">
+  <img src="assets/banner.svg" alt="MatchaBCI: Agentic AI OS for Brain–Computer Interfaces" width="100%">
 </p>
 
 <p align="center">
