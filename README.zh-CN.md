@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="MatchaBCI OS：由智能体代替实验室操作员，让脑机接口走进家庭" width="100%">
+  <img src="assets/banner-zh.svg" alt="MatchaBCI OS：由智能体代替实验室操作员，让脑机接口走进家庭" width="100%">
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <b>简体中文</b>
+  <a href="README.md"><img alt="Switch to English" src="https://img.shields.io/badge/EN-English-D8E2D3?style=for-the-badge&labelColor=9AAE97"></a>
+  <a href="README.zh-CN.md"><img alt="中文（当前）" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87-2F5245?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -13,8 +14,7 @@
   <img alt="paradigm" src="https://img.shields.io/badge/首个范式-运动想象-CFE0C3">
 </p>
 
-> [!NOTE]
-> **这是一个预览版仓库。** 源代码还没有放上来，很快会在这里公开。
+> 📌 **这是一个预览版仓库。** 源代码还没有放上来，很快会在这里公开。
 > 这一页介绍 MatchaBCI 想做什么、现在已经能跑什么、还有哪些没做完。
 > 点 Watch 或 Star，代码发布时会通知你。
 
@@ -65,37 +65,35 @@ flowchart LR
 
 ## 界面一览
 
-下面的截图都来自当前版本，运行在**模拟或回放的脑电数据**上；界面上也会明确标出（“Data: Synthetic / 示例”）。
+下面的截图都来自当前版本，界面语言设为中文（[英文界面截图](README.md#what-it-looks-like)）。它们运行在**模拟或回放的脑电数据**上，界面上也会明确标出（“合成数据”“示例”）。
 
 ### Mac：智能体就在工作台旁边
 
 <p align="center">
-  <img src="assets/screens/mac-home-agent.png" alt="Mac 上的 MatchaOS：首页，右侧智能体正在执行 9 步计划" width="100%">
+  <img src="assets/screens/zh/mac-home-agent.png" width="100%" alt="Mac 上的 MatchaOS：首页，右侧是智能体">
 </p>
 
 <table>
   <tr>
-    <td width="62%"><img src="assets/screens/mac-workbench.png" alt="Mac 工作台：电极图、实时信号质量、校准进度和智能体备注"></td>
-    <td width="38%"><img src="assets/screens/agent-plan-card.png" alt="智能体计划卡：第 4/9 步练习，复述后等待确认"></td>
+    <td width="64%"><img src="assets/screens/zh/mac-signal-check.png" alt="Mac 信号检查：电极位置和逐通道状态，旁边是智能体"></td>
+    <td width="36%"><img src="assets/screens/zh/agent-plan-card.png" alt="智能体计划卡：第 4/9 步，练习"></td>
   </tr>
   <tr>
-    <td><sub>工作台：电极图、信号质量、校准与验证，右侧是智能体的说明。</sub></td>
-    <td><sub>智能体的计划。你确认复述之前，什么都不会执行。</sub></td>
+    <td><sub>信号检查：每个电极的位置，以及是否已经测过。</sub></td>
+    <td><sub>智能体的 9 步计划：从选择信号来源到查看结果。</sub></td>
   </tr>
 </table>
 
-### 电极佩戴指导
-
 <table>
   <tr>
-    <td align="center"><img src="assets/screens/electrode-64.png" width="260" alt="64 通道电极图：良好、一般、差、未接触"></td>
-    <td align="center"><img src="assets/screens/electrode-16-dark.png" width="260" alt="16 通道运动想象导联（深色模式）"></td>
-    <td align="center"><img src="assets/screens/mac-agent-dark.png" width="260" alt="深色模式下的对话：我想用大脑控制点什么"></td>
+    <td align="center"><img src="assets/screens/zh/electrode-16.png" width="260" alt="16 通道运动想象导联及每个电极的接触状态"></td>
+    <td align="center"><img src="assets/screens/zh/mac-agent.png" width="260" alt="对话：我想用大脑控制点什么"></td>
+    <td align="center"><img src="assets/screens/zh/mac-agent-confirm.png" width="260" alt="智能体复述决定，等你回答是或否"></td>
   </tr>
   <tr>
-    <td align="center"><sub>每个电极的接触状态，8 到 64 通道</sub></td>
-    <td align="center"><sub>运动想象导联（C3 · Cz · C4）</sub></td>
+    <td align="center"><sub>电极佩戴指导（C3 · Cz · C4）</sub></td>
     <td align="center"><sub>“我想用大脑控制点什么”</sub></td>
+    <td align="center"><sub>复述确认：你确认之前什么都不执行</sub></td>
   </tr>
 </table>
 
@@ -103,38 +101,44 @@ flowchart LR
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screens/iphone-start.png" width="190" alt="iPhone：你想做什么？"></td>
-    <td align="center"><img src="assets/screens/iphone-agent-running.png" width="190" alt="iPhone：智能体解释模拟数据并开始会话"></td>
-    <td align="center"><img src="assets/screens/iphone-calibration-zh.png" width="190" alt="iPhone：带注视十字的校准"></td>
-    <td align="center"><img src="assets/screens/iphone-control-zh.png" width="190" alt="iPhone：控制光标"></td>
+    <td align="center"><img src="assets/screens/zh/iphone-start.png" width="190" alt="iPhone：你想做什么？"></td>
+    <td align="center"><img src="assets/screens/zh/iphone-agent.png" width="190" alt="iPhone：智能体说明它能做什么"></td>
+    <td align="center"><img src="assets/screens/zh/iphone-calibration.png" width="190" alt="iPhone：跟着提示想象动作"></td>
   </tr>
   <tr>
     <td align="center"><sub>一句话开始</sub></td>
     <td align="center"><sub>每一步都有解释</sub></td>
     <td align="center"><sub>校准</sub></td>
-    <td align="center"><sub>你同意后才开始控制</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screens/iphone-profile-reuse-zh.png" width="190" alt="iPhone：重新检验后复用上次的模型"></td>
-    <td align="center"><img src="assets/screens/watch-calibrating-zh.png" width="190" alt="Apple Watch：校准时的停止与中和大按钮"></td>
-    <td colspan="2"><sub><b>记得你。</b>第二天可以复用前一天的模型，但要先在今天做一次简短的新测试。<br/><br/><b>“停止”永远一按即达。</b>手表通过 Mac、iPhone、Watch 之间加密且双向认证的连接同步会话。</sub></td>
+    <td align="center"><img src="assets/screens/zh/iphone-consent.png" width="190" alt="iPhone：是否同意用这个模型控制？展示验证证据"></td>
+    <td align="center"><img src="assets/screens/zh/iphone-control.png" width="190" alt="iPhone：控制中，可随时撤回同意"></td>
+    <td align="center"><img src="assets/screens/zh/watch-calibrating.png" width="190" alt="Apple Watch：校准时的停止与中和大按钮"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>先看证据，再由你决定</sub></td>
+    <td align="center"><sub>控制随时可以撤回</sub></td>
+    <td align="center"><sub>手表上“停止”一按即达</sub></td>
   </tr>
 </table>
+
+手表通过 Mac、iPhone、Watch 之间加密且双向认证的连接同步会话。
+之后再用时，MatchaBCI 可以复用你上次训练的模型，但要先在当天做一次简短的新测试。
 
 ### Android
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screens/android-step1.png" width="190" alt="Android：第 1/8 步，戴上头戴设备"></td>
-    <td align="center"><img src="assets/screens/android-calibration.png" width="190" alt="Android：校准，想象移动你的右手"></td>
-    <td align="center"><img src="assets/screens/android-consent.png" width="190" alt="Android：同意控制吗？展示验证证据"></td>
-    <td align="center"><img src="assets/screens/android-controlling.png" width="190" alt="Android：控制中，可随时撤回同意"></td>
+    <td align="center"><img src="assets/screens/zh/android-step1.png" width="190" alt="Android：第 1/8 步，戴好头戴设备"></td>
+    <td align="center"><img src="assets/screens/zh/android-calibration.png" width="190" alt="Android：校准，想象左手运动"></td>
+    <td align="center"><img src="assets/screens/zh/android-consent.png" width="190" alt="Android：是否同意控制？展示验证证据"></td>
+    <td align="center"><img src="assets/screens/zh/android-finished.png" width="190" alt="Android：结束"></td>
   </tr>
   <tr>
-    <td align="center"><sub>戴上头戴设备</sub></td>
-    <td align="center"><sub>“想象移动你的右手”</sub></td>
+    <td align="center"><sub>戴好头戴设备</sub></td>
+    <td align="center"><sub>“想象左手运动”</sub></td>
     <td align="center"><sub>先看证据，再由你决定</sub></td>
-    <td align="center"><sub>控制随时可以撤回</sub></td>
+    <td align="center"><sub>结束</sub></td>
   </tr>
 </table>
 

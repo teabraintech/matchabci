@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.zh-CN.md">简体中文</a>
+  <a href="README.md"><img alt="English (current)" src="https://img.shields.io/badge/EN-English-2F5245?style=for-the-badge"></a>
+  <a href="README.zh-CN.md"><img alt="切换到中文" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87-D8E2D3?style=for-the-badge&labelColor=9AAE97"></a>
 </p>
 
 <p align="center">
@@ -67,37 +68,36 @@ We're getting there in two stages:
 
 ## What it looks like
 
-All screenshots below come from the current builds. They run on **simulated or replayed EEG**, and the app marks this on screen ("Data: Synthetic").
+Every screenshot below comes from the current builds with the interface set to English
+([中文界面截图](README.zh-CN.md#界面一览)). They run on **simulated or replayed EEG**, and the app says so on screen ("Data: Synthetic", "Sample").
 
 ### Mac: the agent sits beside the workspace
 
 <p align="center">
-  <img src="assets/screens/mac-home-agent.png" alt="MatchaOS on Mac: home screen with the agent panel working through a 9-step plan" width="100%">
+  <img src="assets/screens/en/mac-home-agent.png" width="100%" alt="MatchaOS on Mac: the home screen, with the agent panel on the right">
 </p>
 
 <table>
   <tr>
-    <td width="62%"><img src="assets/screens/mac-workbench.png" alt="Mac workbench: electrode map, live signal quality, calibration progress and agent notes"></td>
-    <td width="38%"><img src="assets/screens/agent-plan-card.png" alt="Agent plan card: step 4 of 9, practice, with a read-back that waits for confirmation"></td>
+    <td width="64%"><img src="assets/screens/en/mac-signal-check.png" alt="Mac signal check: electrode map and per-channel status, with the agent beside it"></td>
+    <td width="36%"><img src="assets/screens/en/agent-plan-card.png" alt="Agent plan card: step 4 of 9, practice"></td>
   </tr>
   <tr>
-    <td><sub>Workbench: electrode map, signal quality, calibration and validation, with the agent's notes on the right.</sub></td>
-    <td><sub>The agent's plan. Nothing runs until you confirm the read-back.</sub></td>
+    <td><sub>Signal check: where each electrode sits and whether it has been measured yet.</sub></td>
+    <td><sub>The agent's 9-step plan, from choosing a signal source to looking at the results.</sub></td>
   </tr>
 </table>
 
-### Electrode fitting guidance
-
 <table>
   <tr>
-    <td align="center"><img src="assets/screens/electrode-64.png" width="260" alt="64-channel electrode map with good, fair, poor and no-contact states"></td>
-    <td align="center"><img src="assets/screens/electrode-16-dark.png" width="260" alt="16-channel motor imagery montage in dark mode"></td>
-    <td align="center"><img src="assets/screens/mac-agent-dark.png" width="260" alt="Agent conversation in dark mode: I want to control something with my brain"></td>
+    <td align="center"><img src="assets/screens/en/electrode-16.png" width="260" alt="16-channel motor imagery montage with each electrode contact state"></td>
+    <td align="center"><img src="assets/screens/en/mac-agent.png" width="260" alt="Agent conversation: I want to control something with my brain"></td>
+    <td align="center"><img src="assets/screens/en/mac-agent-confirm.png" width="260" alt="The agent reads back the decision and waits for yes or no"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Each electrode's contact, from 8 up to 64 channels</sub></td>
-    <td align="center"><sub>Motor-imagery montage (C3 · Cz · C4)</sub></td>
+    <td align="center"><sub>Electrode fitting guidance (C3 · Cz · C4)</sub></td>
     <td align="center"><sub>"I want to control something with my brain"</sub></td>
+    <td align="center"><sub>Read-back: nothing runs until you confirm</sub></td>
   </tr>
 </table>
 
@@ -105,38 +105,44 @@ All screenshots below come from the current builds. They run on **simulated or r
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screens/iphone-start.png" width="190" alt="iPhone: What would you like to do?"></td>
-    <td align="center"><img src="assets/screens/iphone-agent-running.png" width="190" alt="iPhone: the agent explains simulated data and starts the session"></td>
-    <td align="center"><img src="assets/screens/iphone-calibration-zh.png" width="190" alt="iPhone: calibration with a fixation cross"></td>
-    <td align="center"><img src="assets/screens/iphone-control-zh.png" width="190" alt="iPhone: controlling the cursor"></td>
+    <td align="center"><img src="assets/screens/en/iphone-start.png" width="190" alt="iPhone: What would you like to do?"></td>
+    <td align="center"><img src="assets/screens/en/iphone-agent.png" width="190" alt="iPhone: the agent explains what it can do"></td>
+    <td align="center"><img src="assets/screens/en/iphone-calibration.png" width="190" alt="iPhone: follow the cue and imagine the movement"></td>
   </tr>
   <tr>
     <td align="center"><sub>Start from a sentence</sub></td>
     <td align="center"><sub>The agent explains every step</sub></td>
     <td align="center"><sub>Calibration</sub></td>
-    <td align="center"><sub>Control, after you agree</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screens/iphone-profile-reuse-zh.png" width="190" alt="iPhone: reuse the model from last time, after a fresh check"></td>
-    <td align="center"><img src="assets/screens/watch-calibrating-zh.png" width="190" alt="Apple Watch: big Stop and Neutralize buttons during calibration"></td>
-    <td colspan="2"><sub><b>Remembers you.</b> On day two it can offer yesterday's model, but only after a short fresh test today.<br/><br/><b>Stop is always one tap away.</b> The watch mirrors the session over an encrypted, mutually authenticated link between Mac, iPhone and Watch.</sub></td>
+    <td align="center"><img src="assets/screens/en/iphone-consent.png" width="190" alt="iPhone: agree to control with this model? validation evidence shown"></td>
+    <td align="center"><img src="assets/screens/en/iphone-control.png" width="190" alt="iPhone: control active, consent can be withdrawn"></td>
+    <td align="center"><img src="assets/screens/en/watch-calibrating.png" width="190" alt="Apple Watch: big Stop and Neutralize buttons during calibration"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>The evidence first, then your decision</sub></td>
+    <td align="center"><sub>Control you can withdraw at any time</sub></td>
+    <td align="center"><sub>Stop is always one tap away on the watch</sub></td>
   </tr>
 </table>
+
+The watch follows the session over an encrypted, mutually authenticated link between Mac, iPhone and Watch.
+On a later day, MatchaBCI can offer the model you trained last time, but only after a short fresh test that day.
 
 ### Android
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screens/android-step1.png" width="190" alt="Android: step 1 of 8, put the headset on"></td>
-    <td align="center"><img src="assets/screens/android-calibration.png" width="190" alt="Android: calibration, imagine moving your right hand"></td>
-    <td align="center"><img src="assets/screens/android-consent.png" width="190" alt="Android: agree to control? validation evidence shown"></td>
-    <td align="center"><img src="assets/screens/android-controlling.png" width="190" alt="Android: controlling with consent and a withdraw button"></td>
+    <td align="center"><img src="assets/screens/en/android-step1.png" width="190" alt="Android: step 1 of 8, put the headset on"></td>
+    <td align="center"><img src="assets/screens/en/android-calibration.png" width="190" alt="Android: calibration, imagine moving your left hand"></td>
+    <td align="center"><img src="assets/screens/en/android-consent.png" width="190" alt="Android: agree to control? validation evidence shown"></td>
+    <td align="center"><img src="assets/screens/en/android-finished.png" width="190" alt="Android: finished"></td>
   </tr>
   <tr>
     <td align="center"><sub>Put the headset on</sub></td>
-    <td align="center"><sub>"Imagine moving your right hand"</sub></td>
+    <td align="center"><sub>"Imagine moving your left hand"</sub></td>
     <td align="center"><sub>Evidence, then your decision</sub></td>
-    <td align="center"><sub>Control you can withdraw at any time</sub></td>
+    <td align="center"><sub>Finished</sub></td>
   </tr>
 </table>
 
