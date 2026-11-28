@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-zh.svg" alt="MatchaBCI：面向脑机接口的智能体 AI 操作系统" width="100%">
+  <img src="assets/banner.svg" alt="MatchaBCI: Agentic AI OS for Brain–Computer Interfaces" width="100%">
 </p>
 
 <p align="center">
