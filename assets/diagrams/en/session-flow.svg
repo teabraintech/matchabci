@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" role="img">
+<title>How a session goes</title>
+<defs>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1F3A33" flood-opacity="0.10"/>
+  </filter>
+  <filter id="sh2" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1F3A33" flood-opacity="0.16"/>
+  </filter>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#2F5245"/>
+  </marker>
+  <marker id="arg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#D9A441"/>
+  </marker>
+  <marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#A9C4A0"/>
+  </marker>
+  <linearGradient id="pineg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3E6656"/><stop offset="1" stop-color="#1F3A33"/>
+  </linearGradient>
+  <linearGradient id="paperg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F9FBF7"/><stop offset="1" stop-color="#EEF3EA"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="420" rx="28" fill="url(#paperg)" />
+<text x="48" y="52" font-size="17" font-weight="600" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">Every step can be done by you or by the agent. You choose how much it does on its own.</text>
+<g transform="translate(0 -40)">
+<path d="M100 262 H1100" stroke="#DCE7D3" stroke-width="10" stroke-linecap="round"/>
+<path d="M100 262 H1100" stroke="#A9C4A0" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<path d="M814.2857142857143 216 C 814.2857142857143 166, 538.5714285714286 166, 538.5714285714286 212" stroke="#D9A441" stroke-width="2.5" fill="none" stroke-dasharray="6 6" marker-end="url(#arg)"/>
+<rect x="558.1285714285714" y="165" width="236.60000000000002" height="28" rx="14" fill="#F6E7C4" stroke="#D9A441" stroke-width="1" />
+<text x="676.4285714285714" y="184" font-size="14" font-weight="700" fill="#8A6416" text-anchor="middle" opacity="1" letter-spacing="0">not good enough → more trials</text>
+<path d="M1100.0 216 C 1100.0 102, 518.5714285714286 102, 518.5714285714286 212" stroke="#A9C4A0" stroke-width="2.5" fill="none" stroke-dasharray="6 6" marker-end="url(#ars)"/>
+<rect x="701.7657142857142" y="116" width="215.04000000000002" height="28" rx="14" fill="#EEF3EA" stroke="#A9C4A0" stroke-width="1" />
+<text x="809.2857142857142" y="135" font-size="14" font-weight="700" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">signal drifts → recalibrate</text>
+<circle cx="100.0" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<path d="M89.0 266 C 88.0 248, 112.0 248, 111.0 266" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round"/><circle cx="89.0" cy="268" r="3.5" fill="#fff"/><circle cx="111.0" cy="268" r="3.5" fill="#fff"/>
+<circle cx="127.0" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="127.0" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">1</text>
+<text x="100.0" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Connect</text>
+<text x="100.0" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">headset</text>
+<circle cx="242.85714285714286" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<path d="M228.85714285714286 262 q3.5 -7.0 7.0 0 q3.5 9.8 7.0 0 q3.5 -7.0 7.0 0 q3.5 7.0 7.0 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="1"/>
+<circle cx="269.8571428571429" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="269.8571428571429" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">2</text>
+<text x="242.85714285714286" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Check</text>
+<text x="242.85714285714286" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">signal &amp; fit</text>
+<circle cx="385.7142857142857" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<circle cx="385.7142857142857" cy="262" r="11" stroke="#fff" stroke-width="3" fill="none"/><path d="M382.7142857142857 257 L390.7142857142857 262 L382.7142857142857 267 Z" fill="#fff"/>
+<circle cx="412.7142857142857" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="412.7142857142857" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">3</text>
+<text x="385.7142857142857" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Practice</text>
+<text x="385.7142857142857" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">a few trials</text>
+<circle cx="528.5714285714286" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<path d="M515.5714285714286 262 H541.5714285714286 M528.5714285714286 249 V275" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="555.5714285714286" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="555.5714285714286" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">4</text>
+<text x="528.5714285714286" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Calibrate</text>
+<text x="528.5714285714286" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">bad trials redone</text>
+<circle cx="671.4285714285714" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<circle cx="661.4285714285714" cy="254" r="3.4" fill="#fff"/><circle cx="661.4285714285714" cy="270" r="3.4" fill="#fff"/><circle cx="681.4285714285714" cy="253" r="3.4" fill="#fff"/><circle cx="681.4285714285714" cy="262" r="3.4" fill="#fff"/><circle cx="681.4285714285714" cy="271" r="3.4" fill="#fff"/><path d="M661.4285714285714 254 L681.4285714285714 253" stroke="#fff" stroke-width="1.6" opacity=".8"/><path d="M661.4285714285714 254 L681.4285714285714 262" stroke="#fff" stroke-width="1.6" opacity=".8"/><path d="M661.4285714285714 254 L681.4285714285714 271" stroke="#fff" stroke-width="1.6" opacity=".8"/><path d="M661.4285714285714 270 L681.4285714285714 253" stroke="#fff" stroke-width="1.6" opacity=".8"/><path d="M661.4285714285714 270 L681.4285714285714 262" stroke="#fff" stroke-width="1.6" opacity=".8"/><path d="M661.4285714285714 270 L681.4285714285714 271" stroke="#fff" stroke-width="1.6" opacity=".8"/>
+<circle cx="698.4285714285714" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="698.4285714285714" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">5</text>
+<text x="671.4285714285714" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Train</text>
+<text x="671.4285714285714" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">your model</text>
+<circle cx="814.2857142857143" cy="262" r="45" fill="#F6E7C4"/>
+<circle cx="814.2857142857143" cy="262" r="45" fill="none" stroke="#D9A441" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="814.2857142857143" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<path d="M814.2857142857143 248 L826.2857142857143 253 V263 C 826.2857142857143 271, 820.2857142857143 275, 814.2857142857143 277 C 808.2857142857143 275, 802.2857142857143 271, 802.2857142857143 263 V253 Z" fill="none" stroke="#fff" stroke-width="3"/><path d="M809.2857142857143 262 l4 4 l7 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="841.2857142857143" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="841.2857142857143" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">6</text>
+<rect x="786.0057142857144" y="313" width="56.56" height="20" rx="10" fill="#D9A441" />
+<text x="814.2857142857143" y="327.5" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="1">GATE</text>
+<text x="814.2857142857143" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Test</text>
+<text x="814.2857142857143" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">on fresh trials</text>
+<circle cx="957.1428571428571" cy="262" r="45" fill="#F6E7C4"/>
+<circle cx="957.1428571428571" cy="262" r="45" fill="none" stroke="#D9A441" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="957.1428571428571" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<path d="M948.1428571428571 264 V254 C 948.1428571428571 250, 954.1428571428571 250, 954.1428571428571 254 V261 V251 C 954.1428571428571 247, 960.1428571428571 247, 960.1428571428571 251 V261 V254 C 960.1428571428571 250, 966.1428571428571 250, 966.1428571428571 254 V267 C 966.1428571428571 274, 961.1428571428571 277, 956.1428571428571 277 C 950.1428571428571 277, 944.1428571428571 271, 944.1428571428571 265 Z" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="984.1428571428571" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="984.1428571428571" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">7</text>
+<rect x="928.8628571428571" y="313" width="56.56" height="20" rx="10" fill="#D9A441" />
+<text x="957.1428571428571" y="327.5" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="1">GATE</text>
+<text x="957.1428571428571" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Agree</text>
+<text x="957.1428571428571" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">only you decide</text>
+<circle cx="1100.0" cy="262" r="35" fill="url(#pineg)" filter="url(#sh2)"/>
+<path d="M1093.0 250 L1109.0 265 L1101.0 265 L1105.0 275 L1101.0 277 L1097.0 267 L1092.0 272 Z" fill="#fff"/>
+<circle cx="1127.0" cy="235" r="12" fill="#fff" stroke="#2F5245" stroke-width="1.5"/>
+<text x="1127.0" y="239.5" font-size="13" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">8</text>
+<text x="1100.0" y="360" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Control</text>
+<text x="1100.0" y="383" font-size="14.5" font-weight="500" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">move the cursor</text>
+<rect x="48" y="400" width="1104" height="44" rx="22" fill="#FBE7E2" />
+<rect x="68" y="412" width="20" height="20" rx="5" fill="#E8806C" />
+<text x="102" y="428" font-size="17" font-weight="700" fill="#C9614D" text-anchor="start" opacity="1" letter-spacing="0">Stop: at any moment, everything stops and waits for you</text>
+</g>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 808" width="1200" height="808" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" role="img">
+<title>架构</title>
+<defs>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1F3A33" flood-opacity="0.10"/>
+  </filter>
+  <filter id="sh2" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1F3A33" flood-opacity="0.16"/>
+  </filter>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#2F5245"/>
+  </marker>
+  <marker id="arg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#D9A441"/>
+  </marker>
+  <marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#A9C4A0"/>
+  </marker>
+  <linearGradient id="pineg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3E6656"/><stop offset="1" stop-color="#1F3A33"/>
+  </linearGradient>
+  <linearGradient id="paperg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F9FBF7"/><stop offset="1" stop-color="#EEF3EA"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="808" rx="28" fill="url(#paperg)" />
+<g transform="translate(0 -52)">
+<rect x="48" y="96" width="724" height="136" rx="20" fill="#FFFFFF" stroke="#D5E0CF" stroke-width="1.5" filter="url(#sh)"/>
+<text x="72" y="134" font-size="20" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">应用</text>
+<rect x="235.0" y="142" width="52" height="34" rx="4" fill="none" stroke="#2F5245" stroke-width="3"/><path d="M227.0 182 H295.0" stroke="#2F5245" stroke-width="4" stroke-linecap="round"/>
+<text x="261.0" y="216" font-size="15.5" font-weight="650" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Mac</text>
+<rect x="394.0" y="138" width="26" height="46" rx="6" fill="none" stroke="#2F5245" stroke-width="3"/><path d="M402.0 143 H412.0" stroke="#2F5245" stroke-width="3" stroke-linecap="round"/>
+<text x="407.0" y="216" font-size="15.5" font-weight="650" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">iPhone</text>
+<path d="M544.0 134 H562.0 M544.0 186 H562.0" stroke="#2F5245" stroke-width="5" stroke-linecap="round"/><rect x="538.0" y="142" width="30" height="36" rx="9" fill="none" stroke="#2F5245" stroke-width="3"/>
+<text x="553.0" y="216" font-size="15.5" font-weight="650" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Apple Watch</text>
+<rect x="685.0" y="138" width="28" height="46" rx="5" fill="none" stroke="#2F5245" stroke-width="3"/><circle cx="699.0" cy="177" r="2.5" fill="#2F5245"/>
+<text x="699.0" y="216" font-size="15.5" font-weight="650" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">Android</text>
+<path d="M297.0 118 H517.0" stroke="#D9A441" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="359.0" y="105" width="96.0" height="26" rx="13" fill="#F6E7C4" />
+<g transform="translate(376.0 117) scale(0.55)"><path d="M-7 -2 V-8 C -7 -16, 7 -16, 7 -8 V-2" stroke="#8A6416" stroke-width="3" fill="none"/><rect x="-11" y="-3" width="22" height="17" rx="4" fill="#8A6416"/><circle cx="0" cy="5" r="2.6" fill="#fff"/></g>
+<text x="391.0" y="123" font-size="13" font-weight="700" fill="#8A6416" text-anchor="start" opacity="1" letter-spacing="0">加密连接</text>
+<path d="M410.0 235 V269" stroke="#2F5245" stroke-width="2.5" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<rect x="48" y="272" width="724" height="292" rx="22" fill="#EEF3EA" stroke="#A9C4A0" stroke-width="2" filter="url(#sh)"/>
+<text x="72" y="310" font-size="20" font-weight="750" fill="#2F5245" text-anchor="start" opacity="1" letter-spacing="0">会话内核</text>
+<text x="72" y="334" font-size="15" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">所有发生的事只有一个事实来源</text>
+<rect x="72.0" y="360" width="160.0" height="84" rx="14" fill="#2F5245" filter="url(#sh)"/>
+<text x="88.0" y="395" font-size="17" font-weight="750" fill="#fff" text-anchor="start" opacity="1" letter-spacing="0">网关</text>
+<text x="88.0" y="422" font-size="13.5" font-weight="500" fill="#DCE7D3" text-anchor="start" opacity="1" letter-spacing="0">你和智能体走同一扇门</text>
+<rect x="244.0" y="360" width="160.0" height="84" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="260.0" y="395" font-size="17" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">事件日志</text>
+<text x="260.0" y="422" font-size="13.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">每个决定都能回放</text>
+<rect x="416.0" y="360" width="160.0" height="84" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="432.0" y="395" font-size="17" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">实验范式</text>
+<text x="432.0" y="422" font-size="13.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">运动想象 · ERP · SSVEP</text>
+<rect x="588.0" y="360" width="160.0" height="84" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="604.0" y="395" font-size="17" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">解码器</text>
+<text x="604.0" y="422" font-size="13.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">用你的数据训练</text>
+<rect x="72.0" y="458" width="160.0" height="84" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="88.0" y="493" font-size="17" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">验证关口</text>
+<text x="88.0" y="520" font-size="13.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">在新试次上测试</text>
+<rect x="244.0" y="458" width="160.0" height="84" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="260.0" y="493" font-size="17" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">控制关口</text>
+<text x="260.0" y="520" font-size="13.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">你的同意 · 停止</text>
+<rect x="416.0" y="458" width="160.0" height="84" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="432.0" y="493" font-size="17" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">你的档案</text>
+<text x="432.0" y="520" font-size="13.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">记在你自己的设备上</text>
+<rect x="588.0" y="458" width="160.0" height="84" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
+<g transform="translate(613.0 488) scale(0.75)"><path d="M-7 -2 V-8 C -7 -16, 7 -16, 7 -8 V-2" stroke="#2F5245" stroke-width="3" fill="none"/><rect x="-11" y="-3" width="22" height="17" rx="4" fill="#2F5245"/><circle cx="0" cy="5" r="2.6" fill="#fff"/></g>
+<text x="630.0" y="493" font-size="17" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">隐私</text>
+<text x="604.0" y="520" font-size="13.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">原始信号留在本地</text>
+<path d="M410.0 567 V601" stroke="#2F5245" stroke-width="2.5" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<rect x="48" y="604" width="724" height="116" rx="20" fill="url(#pineg)" filter="url(#sh2)"/>
+<text x="72" y="642" font-size="20" font-weight="750" fill="#fff" text-anchor="start" opacity="1" letter-spacing="0">实时内核</text>
+<text x="168.0" y="641" font-size="15" font-weight="500" fill="#DCE7D3" text-anchor="start" opacity="1" letter-spacing="0">同一个 C++ 引擎，Swift、Python、Android 共用</text>
+<rect x="72" y="664" width="58.0" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+<text x="101.0" y="685" font-size="14" font-weight="650" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="0">滤波</text>
+<rect x="140.0" y="664" width="72.0" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+<text x="176.0" y="685" font-size="14" font-weight="650" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="0">重采样</text>
+<rect x="222.0" y="664" width="86.0" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+<text x="265.0" y="685" font-size="14" font-weight="650" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="0">信号质量</text>
+<rect x="318.0" y="664" width="58.0" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+<text x="347.0" y="685" font-size="14" font-weight="650" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="0">分段</text>
+<rect x="386.0" y="664" width="58.0" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+<text x="415.0" y="685" font-size="14" font-weight="650" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="0">解码</text>
+<path d="M410.0 757 V723" stroke="#2F5245" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="48" y="760" width="1104" height="84" rx="20" fill="#FFFFFF" stroke="#D5E0CF" stroke-width="1.5" filter="url(#sh)"/>
+<text x="72" y="810" font-size="19" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">信号来源</text>
+<rect x="172.0" y="776" width="194.5" height="52" rx="14" fill="#EEF3EA" />
+<path d="M184.0 802 q3.2 -5.0 6.5 0 q3.2 7.0 6.5 0 q3.2 -5.0 6.5 0 q3.2 5.0 6.5 0" stroke="#2F5245" stroke-width="2" fill="none" stroke-linecap="round" opacity="1"/>
+<text x="220.0" y="798" font-size="15" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">脑电设备</text>
+<text x="220.0" y="817" font-size="12.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">BLE · LSL · BrainFlow</text>
+<rect x="376.5" y="776" width="137.0" height="52" rx="14" fill="#EEF3EA" />
+<path d="M388.5 802 q3.2 -5.0 6.5 0 q3.2 7.0 6.5 0 q3.2 -5.0 6.5 0 q3.2 5.0 6.5 0" stroke="#2F5245" stroke-width="2" fill="none" stroke-linecap="round" opacity="1"/>
+<text x="424.5" y="798" font-size="15" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">数据集回放</text>
+<text x="424.5" y="817" font-size="12.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">公开数据</text>
+<rect x="523.5" y="776" width="122.0" height="52" rx="14" fill="#EEF3EA" />
+<path d="M535.5 802 q3.2 -5.0 6.5 0 q3.2 7.0 6.5 0 q3.2 -5.0 6.5 0 q3.2 5.0 6.5 0" stroke="#2F5245" stroke-width="2" fill="none" stroke-linecap="round" opacity="1"/>
+<text x="571.5" y="798" font-size="15" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">模拟数据</text>
+<text x="571.5" y="817" font-size="12.5" font-weight="500" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">先试试看</text>
+<rect x="661.5" y="776" width="173.75" height="52" rx="14" fill="#FFFDF7" stroke="#D9A441" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="677.5" y="798" font-size="15" font-weight="750" fill="#8A6416" text-anchor="start" opacity="1" letter-spacing="0">更多模态</text>
+<text x="677.5" y="817" font-size="12.5" font-weight="500" fill="#A88947" text-anchor="start" opacity="1" letter-spacing="0">fNIRS · 肌电 · 眼电 · …</text>
+<rect x="767.25" y="768" width="60.0" height="18" rx="9" fill="#D9A441" />
+<text x="797.25" y="781" font-size="11" font-weight="800" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="0">即将支持</text>
+<rect x="845.25" y="776" width="131.5" height="52" rx="14" fill="#FFFDF7" stroke="#D9A441" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="861.25" y="798" font-size="15" font-weight="750" fill="#8A6416" text-anchor="start" opacity="1" letter-spacing="0">更多设备</text>
+<text x="861.25" y="817" font-size="12.5" font-weight="500" fill="#A88947" text-anchor="start" opacity="1" letter-spacing="0">消费级与科研级</text>
+<rect x="908.75" y="768" width="60.0" height="18" rx="9" fill="#D9A441" />
+<text x="938.75" y="781" font-size="11" font-weight="800" fill="#fff" text-anchor="middle" opacity="1" letter-spacing="0">即将支持</text>
+<rect x="860" y="96" width="292" height="624" rx="22" fill="url(#pineg)" filter="url(#sh2)"/>
+<g transform="translate(896 136) scale(0.95)"><path d="M0 -20 C 16 -13, 21 5, 8 20 C 3 25, -6 25, -10 21 C -19 11, -16 -9, 0 -20 Z" fill="#A9C4A0"/><path d="M0 -15 C 0 -2, -2 10, -6 21" stroke="#1F3A33" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<text x="924" y="144" font-size="22" font-weight="750" fill="#fff" text-anchor="start" opacity="1" letter-spacing="0">AI 智能体</text>
+<rect x="878" y="174" width="256" height="112" rx="16" fill="#ffffff" opacity="0.10"/>
+<text x="896" y="207" font-size="18.5" font-weight="750" fill="#fff" text-anchor="start" opacity="1" letter-spacing="0">感知</text>
+<rect x="896" y="220" width="47.0" height="24" rx="12" fill="#A9C4A0" />
+<text x="919.5" y="236.5" font-size="12.5" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">秒级</text>
+<text x="896" y="268" font-size="14.5" font-weight="500" fill="#DCE7D3" text-anchor="start" opacity="1" letter-spacing="0">信号质量、疲劳</text>
+<rect x="878" y="298" width="256" height="112" rx="16" fill="#ffffff" opacity="0.10"/>
+<text x="896" y="331" font-size="18.5" font-weight="750" fill="#fff" text-anchor="start" opacity="1" letter-spacing="0">会话</text>
+<rect x="896" y="344" width="59.5" height="24" rx="12" fill="#A9C4A0" />
+<text x="925.75" y="360.5" font-size="12.5" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">分钟级</text>
+<text x="896" y="392" font-size="14.5" font-weight="500" fill="#DCE7D3" text-anchor="start" opacity="1" letter-spacing="0">主持会话，和你对话</text>
+<rect x="878" y="422" width="256" height="112" rx="16" fill="#ffffff" opacity="0.10"/>
+<text x="896" y="455" font-size="18.5" font-weight="750" fill="#fff" text-anchor="start" opacity="1" letter-spacing="0">改进</text>
+<rect x="896" y="468" width="59.5" height="24" rx="12" fill="#A9C4A0" />
+<text x="925.75" y="484.5" font-size="12.5" font-weight="750" fill="#1F3A33" text-anchor="middle" opacity="1" letter-spacing="0">天到周</text>
+<text x="896" y="516" font-size="14.5" font-weight="500" fill="#DCE7D3" text-anchor="start" opacity="1" letter-spacing="0">提议 → 检验 → 晋升</text>
+<rect x="878" y="546" width="256" height="156" rx="16" fill="#F7F9F5" />
+<text x="896" y="580" font-size="17.5" font-weight="750" fill="#1F3A33" text-anchor="start" opacity="1" letter-spacing="0">语言模型</text>
+<path d="M1083 568 H1105 l-5 -5 M1105 579 H1083 l5 5" stroke="#2F5245" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="896" y="606" font-size="14" font-weight="600" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">可替换</text>
+<rect x="896" y="622" width="83.72" height="28" rx="14" fill="#DCE7D3" stroke="#A9C4A0" stroke-width="1" />
+<text x="937.86" y="641" font-size="13" font-weight="700" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">远程 API</text>
+<path d="M985.72 636 h14" stroke="#A9C4A0" stroke-width="2" marker-end="url(#ars)"/>
+<rect x="1007.72" y="622" width="78.0" height="28" rx="14" fill="#FFFFFF" stroke="#A9C4A0" stroke-width="1" />
+<text x="1046.72" y="641" font-size="13" font-weight="700" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">端侧模型</text>
+<text x="896" y="674" font-size="12.5" font-weight="600" fill="#6B7F75" text-anchor="start" opacity="1" letter-spacing="0">现在 → 以后</text>
+<path d="M856 382 H778" stroke="#2F5245" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="816.0" y="373" font-size="13.5" font-weight="750" fill="#2F5245" text-anchor="middle" opacity="1" letter-spacing="0">提议</text>
+<path d="M776 462 H854" stroke="#A9C4A0" stroke-width="2.5" marker-end="url(#ars)"/>
+<text x="816.0" y="453" font-size="13.5" font-weight="750" fill="#6B7F75" text-anchor="middle" opacity="1" letter-spacing="0">事件</text>
+</g>
+</svg>
